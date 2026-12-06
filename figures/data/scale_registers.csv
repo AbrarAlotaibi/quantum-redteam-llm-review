@@ -10,4 +10,4 @@ Kong,kong2025hyqut,10,qubits,simulation (inferred; not stated in the paper),Abst
 Layden,layden2023qmcmc,10,qubits,hardware,"Experimental Implementation: n = 8, 9, 10 on ibmq_mumbai",Table 7 (Section 5),over up to 10 spins,"n = 8, 9, 10 qubits"
 Coyle,coyle2020born,4,qubits,hardware,"Figs. 3-4 and Methods: Aspen-4-4Q-A, 3 to 4 qubits",Table 7 (Section 5),Ising Born machine on 2 to 4 qubits,3-4 qubits
 Cacioppo,cacioppo2023qdm,4,qubits,hardware inference,"Sec. 5: ibm_hanoi, 4 qubits, 37 CNOTs",Table 7 (Section 5),hardware used for inference on 4 qubits,Hardware: 4 qubits
-Pilot,pilot,12,qubits (one per attack component),simulation,released notebook: 12-qubit Born machine over 12 binary components,Section 7.5,12-qubit Born machine,
+Pilot,pilot,12,qubits (one per attack component),simulation,released notebook: 12-qubit Born machine over 12 binary components,Section 6.6,12-qubit Born machine,

@@ -37,6 +37,10 @@ Each agent read only the rule and its own batch of records, with no web access a
 
 The prompts are verbatim except that the absolute paths of the working folder are shortened, the batch number is a placeholder, and three sentences about the first author in the persona of screener C are left out. The numbers that the article quotes from this screening are computed by `../../figures/make_screening_numbers.py`.
 
+## What the article counts
+
+The final column of `phase4_eligibility/frame_screening.csv` applies the third screener's decision, which gives 2,322 eligible records. The article counts as eligible only the 1,961 records that screeners A and B both found eligible, and its table of eligible records by role uses those: on them the two role assignments agree with kappa 0.99, and 17 records received different roles and are not assigned (`phase5_selection/role_report.txt` gives both versions).
+
 ## Validation by the first author
 
 `validation/make_sample.py` draws, with a fixed seed, 60 of the 583 records on which screeners A and B differ and 60 of the 4,714 records that both found not eligible, and shuffles them together. `validation/sample_for_author.csv` lists the 120 records without any screener's code. The first author decided each record under `criteria.md`, first from its title and abstract and then after checking the publication; `validation/author_decisions.csv` holds both decisions, the code, and the reason for each record. `validation/sample_key.csv` holds the stratum and the screeners' codes. `validation/score_validation.py` compares the two and writes `validation/validation_report.txt`.

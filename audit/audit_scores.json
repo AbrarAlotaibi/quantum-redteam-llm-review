@@ -807,7 +807,7 @@
   "confidence": "medium",
   "role": "R5",
   "execution_code": "Sim.",
-  "caveat": "Gain stated against an SVC; small neural heads score 91.1 to 91.4\\%"
+  "caveat": "Gain stated against an SVC; small neural heads score 91.05 to 91.44\\%"
  },
  {
   "key": "li2025qkd",
@@ -914,7 +914,7 @@
   "QA5": "N",
   "QA5_evidence": "No code or repository link in the paper",
   "code_url": null,
-  "notes": "Scored from the full text on 2026-12-06. Found by the repeat of the core search (added to IEEE Xplore on 2026-11-19). At budget 100: score-guided search 40.17 +- 0.68% (WildGuardMix) and 25.75 +- 0.77% (JailbreakBench); random search 40.50 +- 0.92% and 24.89 +- 1.61%; transfer from the MLP proxy 36.43% and 24.46% with one target query, conditional transfer 88.64% and 94.78% (Table II). Clean gate: AUROC 0.894 and 0.775, benign pass rate 91.8% and 33.6% (Table I). Fig. 1: \"QGJ itself is classical.\"",
+  "notes": "Scored from the full text on 2026-12-06. Found by the repeat of the core search (added to IEEE Xplore on 2026-11-19). At budget 100: score-guided search 40.17 +- 0.68% (WildGuardMix) and 25.75 +- 0.77% (JailbreakBench); random search 40.50 +- 0.92% and 24.89 +- 1.61%; transfer from the MLP proxy 36.43% and 24.46% with one target query, conditional transfer 88.64% and 94.78% (Table II). Clean gate: AUROC 0.894 and 0.775, benign pass rate 91.8% and 33.6% (Table I). Fig. 1: \"QGJ itself is classical.\" The first author checked the scores on 2026-12-06.",
   "confidence": "high",
   "caveat": "The quantum gate is the target and the attack is classical; no classical gate is attacked for comparison",
   "role": "R5",
