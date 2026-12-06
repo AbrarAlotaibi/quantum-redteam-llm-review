@@ -1,38 +1,42 @@
-Recomputed from audit_scores.csv
+Recomputed from the audit table in main.tex
 
-studies in the audit table: 36
-QA1: met 20, partly 15, not met 1, not applicable 0
-QA2: met 17, partly 9, not met 2, not applicable 8
-QA3: met 14, partly 12, not met 10, not applicable 0
-QA4: met 11, partly 23, not met 2, not applicable 0
-QA5: met 14, partly 6, not met 16, not applicable 0
+studies in the audit table: 37
+QA1: met 20, partly 16, not met 1, not applicable 0
+QA2: met 18, partly 9, not met 2, not applicable 8
+QA3: met 14, partly 12, not met 11, not applicable 0
+QA4: met 11, partly 24, not met 2, not applicable 0
+QA5: met 14, partly 6, not met 17, not applicable 0
 
-execution groups: circuits 26, quantum-inspired 8, classical solver only 1, QRNG 1
-circuit studies meeting QA2: 16 of 26
-circuit studies meeting QA3: 7 of 26
-circuit studies with QA3 not met: 10
+execution groups: circuits 27, quantum-inspired 8, classical solver only 1, QRNG 1
+circuit studies meeting QA2: 17 of 27
+circuit studies meeting QA3: 7 of 27
+circuit studies with QA3 not met: 11
 circuit studies with hardware results: 14, of which QA3 met: 3 (layden2023qmcmc, romero2025hubo, pelofske2023qaoa)
 quantum-inspired studies meeting QA3: 6 of 8
-studies meeting QA5 (code or data released): 14 of 36
+studies meeting QA5 (code or data released): 14 of 37
 
 R1: 12 studies; QA3 met 3, partly 2, not met 7
 R2: 10 studies; QA3 met 4, partly 5, not met 1
 R3: 5 studies; QA3 met 4, partly 1, not met 0
 R4: 4 studies; QA3 met 3, partly 0, not met 1
-R5: 7 studies; QA3 met 1, partly 4, not met 2
+R5: 8 studies; QA3 met 1, partly 4, not met 3
 R6: 1 studies; QA3 met 0, partly 1, not met 0
 
+cross-check against audit_scores.csv: 37 rows, 0 mismatches
+
+pilot table rows read: 7
+
 register sizes of the scale figure (scale_registers.csv): 12 rows
-  Token      15 qubits                             
-  Prompt    750 qubits                             
-  Romero    156 qubits                             audit csv ok
-  Pelofske  127 qubits                             audit csv ok
-  Flores    120 qubits (one per binary variable)   audit csv ok
-  Huang      68 qubits                             audit csv ok
-  Li         11 qubits                             audit csv ok
-  Kong       10 qubits                             audit csv ok
-  Layden     10 qubits                             audit csv ok
-  Coyle       4 qubits                             audit csv ok
-  Cacioppo    4 qubits                             audit csv ok
-  Pilot      12 qubits (one per attack component)  
+  Token      15 qubits                             manuscript ok
+  Prompt    750 qubits                             manuscript ok
+  Romero    156 qubits                             audit csv ok; manuscript ok
+  Pelofske  127 qubits                             audit csv ok; manuscript ok
+  Flores    120 qubits (one per binary variable)   audit csv ok; manuscript ok
+  Huang      68 qubits                             audit csv ok; manuscript ok
+  Li         11 qubits                             audit csv ok; manuscript ok
+  Kong       10 qubits                             audit csv ok; manuscript ok
+  Layden     10 qubits                             audit csv ok; manuscript ok
+  Coyle       4 qubits                             audit csv ok; manuscript ok
+  Cacioppo    4 qubits                             audit csv ok; manuscript ok
+  Pilot      12 qubits (one per attack component)  manuscript ok
 register sizes not confirmed: 0

@@ -23,7 +23,7 @@ Of the 69 records, 50 were screened in the first run and 19 are new. Four record
 | EXCLUDE-E2 (fails Q, S or L) | 9 |
 | EXCLUDE-E3 (not a scholarly study) | 5 |
 
-The included record is "QGJ: Semantic Jailbreaks Against Hybrid Quantum-Classical Safety Gates" (IEEE CCPQT 2026, doi:10.1109/CCPQT71140.2026.11780296), added to IEEE Xplore on 19 November 2026. The agreement check by two further screeners (`../agreement_check/`) covers the 54 records of the first run only.
+The included record is "QGJ: Semantic Jailbreaks Against Hybrid Quantum-Classical Safety Gates" (IEEE CCPQT 2026, doi:10.1109/CCPQT71140.2026.11780296), added to IEEE Xplore on 19 November 2026. It was read in full and scored on QA1 to QA5 (`../../audit/audit_scores.json`, key `wang2026qgj`); it is the fourth core inclusion and the 37th primary study (`../selected_studies.csv`). In it the quantum component is the safety gate under attack, and the attack is classical. The agreement check by two further screeners (`../agreement_check/`) covers the 54 records of the first run only.
 
 ## Coverage check in the publisher databases
 

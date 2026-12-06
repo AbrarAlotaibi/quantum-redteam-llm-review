@@ -1,13 +1,14 @@
-"""Check the selection of the 30 primary studies against the released records.
+"""Check the selection of the primary studies against the released records.
 
 Reads search/selected_studies.csv (one row per primary study: its record in the sampling
 frame, if any, the route by which it entered the review, and the inclusion criterion),
 and checks it against the other released files:
 
-  audit/audit_scores.csv     the 30 audited studies; task, scale and execution mode
+  audit/audit_scores.csv     the audited studies; task, scale and execution mode
   search/candidates.csv      the 7,312 records of the sampling frame, with the prescreen flag and the
                              decision columns filled by fill_decisions.py
-  search/s1_screening.csv    the screening of the 54 records of the core search
+  search/s1_screening.csv    the screening of the 54 records of the core search (first run)
+  search/core_rerun/         the repeat of the core search and the screening of its new records
   search/frame_screening/    the eligibility screening of the other 7,258 records in phases (two
                              screeners, abstracts retrieved and records screened again, third
                              screener where the two differ), and the roles of the eligible ones
@@ -34,6 +35,8 @@ def main():
     cand = {r["uid"]: r for r in rows("search/candidates.csv")}
     s1 = rows("search/s1_screening.csv")
     core_included = {r["uid"] for r in s1 if r["final_decision"] == "INCLUDE"}
+    rerun = rows("search/core_rerun/rerun_2026-12-06_screening.csv")
+    rerun_included = {r["uid"] for r in rerun if r["primary_screening"] == "INCLUDE"}
     problems = []
 
     def check(ok, message):
@@ -43,12 +46,13 @@ def main():
 
     check({r["key"] for r in sel} == set(audit) and len(sel) == len(audit),
           "the selected studies are exactly the %d audited studies" % len(audit))
-    check(all(r["uid"] in cand for r in sel if r["uid"]), "every record id given exists in the sampling frame")
+    check(all(r["uid"] in cand or r["uid"] in rerun_included for r in sel if r["uid"]),
+          "every record id given exists in the sampling frame or in the repeat of the core search")
 
     routes = Counter(r["route"] for r in sel)
-    check(routes == Counter({"representative": 33, "core": 3}), "routes: 3 from the core search, 33 representative (%s)" % dict(routes))
-    check({r["uid"] for r in sel if r["route"] == "core"} == core_included,
-          "the three core studies are the records screened as INCLUDE in s1_screening.csv")
+    check(routes == Counter({"representative": 33, "core": 4}), "routes: 4 from the core search, 33 representative (%s)" % dict(routes))
+    check({r["uid"] for r in sel if r["route"] == "core"} == core_included | rerun_included,
+          "the four core studies are the records screened as INCLUDE in s1_screening.csv and in the repeat")
 
     rep = [r for r in sel if r["route"] == "representative"]
     in_frame = [r for r in rep if r["uid"]]
@@ -58,7 +62,7 @@ def main():
     check(crit == Counter({"IC1": 16, "IC2": 17}), "criteria of the representative studies: %s" % dict(crit))
     check(all(r["criterion"] == "core rule" for r in sel if r["route"] == "core"), "core studies carry the rule of the core search")
 
-    flags = Counter(cand[r["uid"]]["prescreen_flag"] for r in sel if r["uid"])
+    flags = Counter(cand[r["uid"]]["prescreen_flag"] for r in sel if r["uid"] in cand)
     check(not (set(flags) & set(EXCLUDED_TOPIC_FLAGS)),
           "no selected study carries the flag of an excluded topic (flags: %s)" % dict(flags))
 
@@ -74,6 +78,11 @@ def main():
     check((len(s1), dec["INCLUDE"], dec["RELATED_REVIEW"], dec["DUPLICATE"], dec["EXCLUDE-E1"], dec["EXCLUDE-E2"], dec["EXCLUDE-E3"])
           == (54, 3, 6, 1, 5, 26, 13),
           "core screening: 54 records, 3 included, 6 related reviews, 1 duplicate, 5 cryptography, 26 off topic, 13 not scholarly")
+
+    rdec = Counter(r["primary_screening"] for r in rerun)
+    check((len(rerun), rdec["INCLUDE"], rdec["RELATED_REVIEW"], rdec["EXCLUDE-E1"], rdec["EXCLUDE-E2"], rdec["EXCLUDE-E3"]) == (19, 1, 2, 2, 9, 5)
+          and not ({r["uid"] for r in rerun} & {r["uid"] for r in s1}),
+          "repeat of the core search: 19 new records, 1 included, 2 related reviews, 2 cryptography, 9 off topic, 5 not scholarly")
 
     # the decision columns of the candidate sheet (filled by fill_decisions.py)
     frame = {r["uid"]: r for r in rows("search/frame_screening/phase4_eligibility/frame_screening.csv")}
@@ -110,7 +119,7 @@ def main():
                           "no": len(s1) - len(core_included) + both_not + adj_not + len(excl)}),
           "candidate sheet: include = yes %d, eligible but not selected %d, no %d" % (inc["yes"], inc["eligible, not selected"], inc["no"]))
     yes = {u for u, r in cand.items() if r["include"] == "yes"}
-    check(yes == {r["uid"] for r in sel if r["uid"]}, "the records marked yes are the selected studies that are in the sheet")
+    check(yes == {r["uid"] for r in sel if r["uid"] in cand}, "the records marked yes are the selected studies that are in the sheet")
     no = {u for u, r in cand.items() if r["include"] == "no"}
     check(no == {r["uid"] for r in s1 if r["final_decision"] != "INCLUDE"} | {u for u, r in frame.items() if r["final"] == "not eligible"} | {x["uid"] for x in excl}
           and all(cand[u]["exclusion_reason"] for u in no),

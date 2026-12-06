@@ -17,7 +17,7 @@ search/
                          include = yes (32 primary studies), eligible but not selected (2,292), or no (4,988, with
                          the reason)
   s1_screening.csv       final decisions for the 54 core-search records, with all three screenings and the adjudication
-  selected_studies.csv   the 36 primary studies: record in the sampling frame (if any), route into the review, criterion
+  selected_studies.csv   the 37 primary studies: record in the sampling frame (if any), route into the review, criterion
   full_text_exclusions.csv  the record that was eligible on title and abstract and was set aside after the full
                          text was read, with the reason
   fill_decisions.py      fills the decision columns of candidates.csv from s1_screening.csv, frame_screening/ and
@@ -30,7 +30,7 @@ search/
                          differ, the final eligibility (2,322 eligible), and the roles of the eligible records from
                          which the representative studies are selected (README inside)
 audit/
-  audit_scores.json/csv  evidence audit of the 36 primary studies: QA1 to QA5, execution mode, scale, baselines, evidence
+  audit_scores.json/csv  evidence audit of the 37 primary studies: QA1 to QA5, execution mode, scale, baselines, evidence
   additions_check/       second, independent scoring of the seven studies added on 18 November 2026 (README inside)
   full_text_exclusions.json  the audit record of the study that is no longer counted as a primary study
   audit_check/           blind two-agent re-scoring of a 10-study subset (README inside)
@@ -85,7 +85,7 @@ Two blind LLM agents with distinct reviewer personas re-scored a stratified subs
 - `search/agreement_check/agreement.py` recomputes the kappa values from the screening files.
 - `python figures/make_figure_data.py audit/audit_scores.csv figures/data` rebuilds the audit counts behind the figures.
 - `python search/frame_screening/agreement.py` rebuilds the final eligibility sheet of the sampling frame from the phase files, with its agreement and role reports; `python figures/make_screening_numbers.py` rebuilds the numbers that the article quotes from it.
-- `python search/fill_decisions.py` fills the decision columns of `search/candidates.csv`; `python search/check_selection.py` checks the selection of the 36 primary studies and those columns against the released records.
+- `python search/fill_decisions.py` fills the decision columns of `search/candidates.csv`; `python search/check_selection.py` checks the selection of the 37 primary studies and those columns against the released records.
 - `python pilot/nb_to_script.py protocol_pilot_tier1.ipynb run_pilot.py`, then `python run_pilot.py`, reruns the illustration and writes `log.csv` (about ten minutes on a CPU; needs numpy, pandas, scipy, scikit-learn, matplotlib, torch and pennylane).
 - `python pilot/ttd_censored.py pilot/rerun/per_seed.csv` gives, per generator, the seeds that reached 50% coverage within the budget and the restricted mean time to that threshold, with the paired differences.
 - `python pilot/check_pilot_numbers.py pilot/rerun/log.csv` recomputes the table of the illustration and the paired differences, and `python figures/make_pilot_curves.py pilot/rerun/log.csv figures/data` rebuilds the coverage curves.
