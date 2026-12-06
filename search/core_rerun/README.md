@@ -13,7 +13,7 @@ Of the 69 records, 50 were screened in the first run and 19 are new. Four record
 
 ## Screening of the 19 new records
 
-`rerun_2026-12-06_screening.csv` holds the primary screening of the 19 new records under the rule of the first run (`../agreement_check/criteria.md`), with the basis and a reason for each decision. The column `author_review` is filled when an author has reviewed the decision; until then the decisions are provisional.
+`rerun_2026-12-06_screening.csv` holds the primary screening of the 19 new records under the rule of the first run (`../agreement_check/criteria.md`), with the basis and a reason for each decision. The first author reviewed all 19 decisions on 6 December 2026 and agreed with each; the columns `author_review` and `author_note` hold the review.
 
 | Decision | Records |
 |---|---|
