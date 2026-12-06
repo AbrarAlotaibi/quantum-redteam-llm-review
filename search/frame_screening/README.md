@@ -37,9 +37,11 @@ Each agent read only the rule and its own batch of records, with no web access a
 
 The prompts are verbatim except that the absolute paths of the working folder are shortened, the batch number is a placeholder, and three sentences about the first author in the persona of screener C are left out. The numbers that the article quotes from this screening are computed by `../../figures/make_screening_numbers.py`.
 
-## Validation by the authors
+## Validation by the first author
 
-`validation/make_sample.py` draws, with a fixed seed, 60 of the 583 records on which screeners A and B differ and 60 of the 4,714 records that both found not eligible, and shuffles them together. `validation/sample_for_author.csv` lists the 120 records without any screener's code; an author decides each one under `criteria.md` and enters `eligible` or `not eligible`. `validation/sample_key.csv` holds the stratum and the screeners' codes of each record and is opened only afterward. `validation/score_validation.py` then gives, with Wilson 95% intervals, the share of jointly excluded records that the author finds eligible and the author's agreement with each screener on the discordant records. The decisions are not yet entered.
+`validation/make_sample.py` draws, with a fixed seed, 60 of the 583 records on which screeners A and B differ and 60 of the 4,714 records that both found not eligible, and shuffles them together. `validation/sample_for_author.csv` lists the 120 records without any screener's code. The first author decided each record under `criteria.md`, first from its title and abstract and then after checking the publication; `validation/author_decisions.csv` holds both decisions, the code, and the reason for each record. `validation/sample_key.csv` holds the stratum and the screeners' codes. `validation/score_validation.py` compares the two and writes `validation/validation_report.txt`.
+
+Result (decision after checking the publication, Wilson 95% intervals): 45 of the 60 discordant records are eligible (75%, 63% to 84%), and the author agrees with the third screener on 40 of the 60 (67%, 54% to 77%); 2 of the 60 jointly excluded records are eligible (3%, 1% to 11%). The check of the publication changed 13 of the 120 decisions made from title and abstract. The records that both screeners found eligible were not sampled.
 
 ## Agreement
 

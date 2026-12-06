@@ -1,0 +1,17 @@
+Validation sample: 120 records; decisions changed after checking the publication: 13
+
+discordant (60 records)
+  author finds eligible, after checking the publication: 45/60 = 0.750 [0.628, 0.842]
+    agrees with third screener:  40/60 = 0.667 [0.541, 0.773]
+    agrees with screener A:      15/60 = 0.250 [0.158, 0.372]
+    agrees with screener B:      45/60 = 0.750 [0.628, 0.842]
+  author finds eligible, from title and abstract: 37/60 = 0.617 [0.490, 0.729]
+    agrees with third screener:  38/60 = 0.633 [0.507, 0.744]
+    agrees with screener A:      23/60 = 0.383 [0.271, 0.510]
+    agrees with screener B:      37/60 = 0.617 [0.490, 0.729]
+  author's codes: IC2 37, NO 14, IC1 8, REVIEW 1
+
+jointly_excluded (60 records)
+  author finds eligible, after checking the publication: 2/60 = 0.033 [0.009, 0.114]
+  author finds eligible, from title and abstract: 1/60 = 0.017 [0.003, 0.089]
+  author's codes: NO 32, REVIEW 11, EC1 6, EC3 6, EC4 3, IC1 1, IC2 1
