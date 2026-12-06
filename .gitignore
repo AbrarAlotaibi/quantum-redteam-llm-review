@@ -1,2 +1,4 @@
 local_only/
 __pycache__/
+search/core_rerun/raw_*/
+search/core_rerun/*_with_abstracts.csv

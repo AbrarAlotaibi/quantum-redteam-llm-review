@@ -12,7 +12,7 @@ search/
   queries.json           exact query strings sent to each source, for each search
   search_log.md          run date, per-source counts, deduplication rules, pre-screen keyword rules
   manual_queries.md      the same strings formatted for IEEE Xplore, ACM DL and ScienceDirect
-  manual_counts.md       direct IEEE Xplore, ACM DL and ScienceDirect counts (2026-10-24), a coverage check
+  manual_counts.md       direct IEEE Xplore, ACM DL and ScienceDirect counts (2026-10-24, core search again 2026-12-06), a coverage check
   candidates.csv         7,312 unique records (metadata only; see "What is not included"), each with a decision:
                          include = yes (32 primary studies), eligible but not selected (2,292), or no (4,988, with
                          the reason)
@@ -24,6 +24,7 @@ search/
                          selected_studies.csv
   check_selection.py     checks that list, the frame screening and the filled columns against the released records
   agreement_check/       blind two-agent agreement check on the core screening (README inside)
+  core_rerun/            repeat of the core search on 2026-12-06: records, new records and their screening (README inside)
   frame_screening/       eligibility screening of the 7,258 records of the sampling frame, in phases: two independent
                          screeners, abstracts retrieved and records screened again, a third screener where the two
                          differ, the final eligibility (2,322 eligible), and the roles of the eligible records from

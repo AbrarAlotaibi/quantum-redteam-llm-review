@@ -57,3 +57,15 @@ The first author loaded the S2 to S4 sub-queries manually in the browser after t
 | S4 (Q AND G) | 645 (no CS filter) | 96 | 77 |
 
 **Conclusion.** No direct database search returned a core record outside the 54 screened from the open indexes. The S2 to S4 results were not merged into `candidates.csv`; they are reported as a coverage check only.
+
+## Repeat of the core search (run 2026-12-06)
+
+The S1 strings were run again in the three databases when the core search was repeated (`core_rerun/`).
+
+| Database | Records | Notes |
+|---|---|---|
+| IEEE Xplore | 3 | The same three records as on 2026-10-24 |
+| ACM Digital Library | 0 | |
+| ScienceDirect | 2 | Twelve sub-queries; both records from sub-query 4, the same as on 2026-10-24 |
+
+No record outside those already screened. IEEE Xplore does not return "QGJ: Semantic Jailbreaks Against Hybrid Quantum-Classical Safety Gates" (document 11780296, added on 2026-11-19), which the open indexes return: the command search matches the quoted phrase "large language model" literally, and the abstract has "large language models (LLMs)".

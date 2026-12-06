@@ -1,0 +1,14 @@
+Repeat of the core search S1 on 2026-12-06
+
+OpenAlex          reported 72, retrieved 72, complete True, fetched 2026-12-06T16:26:54Z
+arXiv             reported 1, retrieved 1, complete True, fetched 2026-12-06T16:26:55Z
+Semantic Scholar  reported 20, retrieved 20, complete True, fetched 2026-12-06T16:26:55Z
+
+unique records in the repeat: 69
+unique records of S1 in the first run (2026-10-23): 54
+new records: 19
+records of the first run that the indexes no longer return: 4
+  gone: QRS-0ee50cc070 | Project Aletheia V4: The Complete Physics of LLM Truth — From Phase Transitions to the 14B
+  gone: QRS-e653fff279 | QNFO 100-Year Paradigm Forecast v2.0: Calibrated Bayesian Cascade with Scenario Testing
+  gone: QRS-c3636b5935 | Recursive Priced Falsification: Asymmetric Trials with a Forecast-Scored Planner for Auton
+  gone: QRS-ac71695980 | The Geometry of Refusal: A Topological and Dynamical Analysis of Generative Boundary Condi
