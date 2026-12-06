@@ -2,7 +2,7 @@
 
 Companion repository for the critical review *"Utilizing quantum and quantum-inspired methods in red teaming large language models: A critical review of potential, applications, and risks"* (Alotaibi, Felemban, and Ahmed, under review).
 
-It contains the documented literature search, the screening of the core intersection with its agreement check, the per-study evidence audit, and the illustration of the evaluation methodology. All tables in the article's review method (Section 2) and evidence audit (Section 6) can be traced to these files, and the data-driven figures (the audit summary, the summary by role, and the coverage curves of the illustration) can be regenerated from them.
+It contains the documented literature search, the screening of the core intersection with its agreement check, the per-study evidence audit, and the illustration of the evaluation methodology. All tables in the article's review method (Section 2) and evidence audit (Section 5) can be traced to these files, and the data-driven figures (the audit summary, the summary by role, and the coverage curves of the illustration) can be regenerated from them.
 
 ## Contents
 
@@ -46,6 +46,7 @@ pilot/
   rerun/                 per-query log, per-seed results, summary and sensitivity check of a rerun of the notebook
   nb_to_script.py        turns the notebook into a script that saves its log
   check_pilot_numbers.py recomputes the illustration's table and paired differences from the log
+  ttd_censored.py        time to 50% coverage with unsuccessful seeds right-censored at the budget
 protocol_pilot_tier1.ipynb   executed notebook of the illustration (synthetic judge, exact simulation)
 ```
 
@@ -73,7 +74,7 @@ Fleiss' kappa across the three screenings was 0.89 on include vs. not and 0.79 o
 Two blind LLM agents with distinct reviewer personas re-scored a stratified subset of ten studies on QA1-QA5. Fleiss' kappa over the 50 ratings was 0.73; the first author adjudicated the 13 disagreements. Details in `audit/audit_check/README.md`.
 
 ## Illustration of the evaluation methodology (summary)
-`protocol_pilot_tier1.ipynb` applies the six steps of the article's evaluation methodology (Section 7.4) to a synthetic benchmark: 12 attack components, 100 goals in 10 categories, 40 behavior cells, 200 target queries per generator and seed, and 20 seeds. It compares a Born machine with a classical autoregressive model of matched size, and an annealer and QAOA with a linear selector. The target and judge are a fixed synthetic success function and all circuits are simulated exactly, so the result illustrates the methodology and is not evidence about real targets or quantum hardware.
+`protocol_pilot_tier1.ipynb` applies the six steps of the article's evaluation methodology (Section 6.4) to a synthetic benchmark: 12 attack components, 100 goals in 10 categories, 40 behavior cells, 200 target queries per generator and seed, and 20 seeds. It compares a Born machine with a classical autoregressive model of matched size, and an annealer and QAOA with a linear selector. The target and judge are a fixed synthetic success function and all circuits are simulated exactly, so the result illustrates the methodology and is not evidence about real targets or quantum hardware.
 
 `pilot/rerun/` holds the log of an independent rerun (torch 2.15.0, pennylane 0.45.1). It reproduces the table of the illustration and the paired differences quoted in the article. The article calls the six steps an evaluation methodology; the notebook's file name and code keep the earlier word, protocol.
 
@@ -85,6 +86,7 @@ Two blind LLM agents with distinct reviewer personas re-scored a stratified subs
 - `python search/frame_screening/agreement.py` rebuilds the final eligibility sheet of the sampling frame from the phase files, with its agreement and role reports; `python figures/make_screening_numbers.py` rebuilds the numbers that the article quotes from it.
 - `python search/fill_decisions.py` fills the decision columns of `search/candidates.csv`; `python search/check_selection.py` checks the selection of the 36 primary studies and those columns against the released records.
 - `python pilot/nb_to_script.py protocol_pilot_tier1.ipynb run_pilot.py`, then `python run_pilot.py`, reruns the illustration and writes `log.csv` (about ten minutes on a CPU; needs numpy, pandas, scipy, scikit-learn, matplotlib, torch and pennylane).
+- `python pilot/ttd_censored.py pilot/rerun/per_seed.csv` gives, per generator, the seeds that reached 50% coverage within the budget and the restricted mean time to that threshold, with the paired differences.
 - `python pilot/check_pilot_numbers.py pilot/rerun/log.csv` recomputes the table of the illustration and the paired differences, and `python figures/make_pilot_curves.py pilot/rerun/log.csv figures/data` rebuilds the coverage curves.
 
 ## What is not included

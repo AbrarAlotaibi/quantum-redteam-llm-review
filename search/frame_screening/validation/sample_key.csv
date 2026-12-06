@@ -1,0 +1,121 @@
+uid,stratum,code_A,code_B,code_C,final
+QRS-1f29a378ce,discordant,NO,IC2,NO,not eligible
+QRS-eff0ac5705,jointly_excluded,NO,NO,,not eligible
+QRS-975a04ad85,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-ec051aa1d3,jointly_excluded,EC1,EC1,,not eligible
+QRS-66cba2b372,jointly_excluded,EC3,EC3,,not eligible
+QRS-7a68ad68fc,discordant,NO,IC2,IC2,eligible
+QRS-1fc2e30742,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-ca6e3139a2,jointly_excluded,NO,NO,,not eligible
+QRS-79677eba37,jointly_excluded,EC4,EC4,,not eligible
+QRS-b5dfd98858,jointly_excluded,EC4,EC4,,not eligible
+QRS-9d4bf84878,discordant,NO,IC1,IC1,eligible
+QRS-ba4259cb70,jointly_excluded,NO,NO,,not eligible
+QRS-f5a12d4d9c,jointly_excluded,NO,NO,,not eligible
+QRS-0d8f3dc4ae,discordant,NO,IC1,IC1,eligible
+QRS-7238ef32e1,discordant,NO,IC2,NO,not eligible
+QRS-1d41d61581,discordant,NO,IC2,IC2,eligible
+QRS-e176154724,discordant,NO,IC2,IC2,eligible
+QRS-377d6cb3b5,jointly_excluded,NO,NO,,not eligible
+QRS-44429d4852,jointly_excluded,NO,NO,,not eligible
+QRS-f4e0e128e5,discordant,NO,IC2,IC2,eligible
+QRS-0cd1da6f2b,jointly_excluded,NO,NO,,not eligible
+QRS-2666ff6569,discordant,NO,IC2,IC2,eligible
+QRS-104633da33,jointly_excluded,NO,EC3,,not eligible
+QRS-1ebb638a83,discordant,NO,IC2,NO,not eligible
+QRS-ec40d5301c,discordant,NO,IC2,NO,not eligible
+QRS-ae12c84485,discordant,NO,IC2,IC2,eligible
+QRS-1642c39fcf,discordant,NO,IC2,IC2,eligible
+QRS-837bc93a61,jointly_excluded,NO,NO,,not eligible
+QRS-608080ad33,jointly_excluded,NO,NO,,not eligible
+QRS-391bef127e,discordant,NO,IC2,EC4,not eligible
+QRS-c4a57a2ad9,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-5a30ae9178,jointly_excluded,NO,NO,,not eligible
+QRS-bbe6ee6dfc,discordant,EC4,IC1,EC4,not eligible
+QRS-d8e12ab77f,jointly_excluded,NO,NO,,not eligible
+QRS-3f850d4cf5,discordant,NO,IC2,IC2,eligible
+QRS-5d727f772f,discordant,NO,IC2,NO,not eligible
+QRS-7d94a1b716,jointly_excluded,NO,NO,,not eligible
+QRS-acc0d662d5,jointly_excluded,EC1,EC1,,not eligible
+QRS-dc2f69994d,jointly_excluded,NO,NO,,not eligible
+QRS-5389554751,jointly_excluded,NO,NO,,not eligible
+QRS-e166130a60,jointly_excluded,NO,NO,,not eligible
+QRS-0675e0c80f,discordant,NO,IC2,IC2,eligible
+QRS-178b5edaa4,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-629852b1d8,discordant,NO,IC2,IC2,eligible
+QRS-4180d15501,jointly_excluded,NO,NO,,not eligible
+QRS-d05da74da2,discordant,NO,IC2,NO,not eligible
+QRS-8a7c9912b6,discordant,NO,IC2,NO,not eligible
+QRS-dca0b4685f,jointly_excluded,EC3,EC3,,not eligible
+QRS-8e77a079e7,discordant,NO,IC2,NO,not eligible
+QRS-1f7e4a2e17,discordant,NO,IC2,NO,not eligible
+QRS-a86e48073b,jointly_excluded,EC1,EC1,,not eligible
+QRS-6e0cc06c01,discordant,NO,IC2,IC2,eligible
+QRS-d35e805a4b,jointly_excluded,NO,NO,,not eligible
+QRS-efcd0621ea,discordant,NO,IC2,IC2,eligible
+QRS-30cc41ac8a,jointly_excluded,EC4,EC4,,not eligible
+QRS-44f173e3ed,jointly_excluded,EC4,EC4,,not eligible
+QRS-1b0ab0dc82,discordant,NO,IC2,NO,not eligible
+QRS-59e2266792,discordant,NO,IC2,IC2,eligible
+QRS-5fc828b2da,jointly_excluded,REVIEW,NO,,not eligible
+QRS-accc695248,jointly_excluded,NO,NO,,not eligible
+QRS-d0a9d8555e,discordant,NO,IC1,IC1,eligible
+QRS-032420a851,discordant,NO,IC2,NO,not eligible
+QRS-671b393926,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-860adcf919,discordant,NO,IC1,IC1,eligible
+QRS-95799e6c0c,discordant,NO,IC2,IC2,eligible
+QRS-69a5fe852e,jointly_excluded,NO,NO,,not eligible
+QRS-28e598848b,discordant,NO,IC2,IC2,eligible
+QRS-e1b5063b1c,jointly_excluded,NO,NO,,not eligible
+QRS-1c68b3df9c,discordant,NO,IC2,NO,not eligible
+QRS-3dc2bd22ae,discordant,NO,IC1,IC1,eligible
+QRS-ae72c24e66,jointly_excluded,NO,NO,,not eligible
+QRS-af374816ac,discordant,NO,IC2,IC2,eligible
+QRS-243fb5fe69,discordant,NO,IC1,NO,not eligible
+QRS-3197b4c8ff,jointly_excluded,EC1,EC1,,not eligible
+QRS-d1016d2fc1,discordant,NO,IC2,IC2,eligible
+QRS-622aa4b8f0,discordant,NO,IC2,IC2,eligible
+QRS-0e3eb91452,discordant,NO,IC2,IC2,eligible
+QRS-be3fe793a0,discordant,NO,IC2,NO,not eligible
+QRS-513dfbe95c,jointly_excluded,EC3,EC3,,not eligible
+QRS-dcf9346745,discordant,NO,IC2,IC2,eligible
+QRS-c78aec1851,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-a4d5a4b290,discordant,REVIEW,IC1,REVIEW,not eligible
+QRS-1111fa030c,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-7459304027,jointly_excluded,NO,NO,,not eligible
+QRS-5d848a1a78,discordant,NO,IC2,IC2,eligible
+QRS-39b7cd624b,jointly_excluded,NO,NO,,not eligible
+QRS-695877d013,jointly_excluded,NO,NO,,not eligible
+QRS-a4a963c998,discordant,NO,IC2,NO,not eligible
+QRS-36c0886f38,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-644a555baf,discordant,NO,IC2,NO,not eligible
+QRS-46027f1f79,discordant,NO,IC2,IC2,eligible
+QRS-8d1178da03,jointly_excluded,NO,NO,,not eligible
+QRS-05aa04bfee,discordant,NO,IC1,IC1,eligible
+QRS-7be571999b,jointly_excluded,NO,EC3,,not eligible
+QRS-9357b52173,discordant,NO,IC2,IC2,eligible
+QRS-18d7924909,discordant,NO,IC2,IC2,eligible
+QRS-f807accdd0,jointly_excluded,NO,NO,,not eligible
+QRS-ad327fc2db,discordant,NO,IC2,IC2,eligible
+QRS-c13443c974,jointly_excluded,NO,NO,,not eligible
+QRS-ca40bb4cd6,jointly_excluded,NO,NO,,not eligible
+QRS-7acbda5251,discordant,NO,IC1,REVIEW,not eligible
+QRS-273fe8b8e5,jointly_excluded,NO,NO,,not eligible
+QRS-5cc7becc24,jointly_excluded,NO,NO,,not eligible
+QRS-d3badce7a9,jointly_excluded,NO,NO,,not eligible
+QRS-92fdc147c3,jointly_excluded,REVIEW,REVIEW,,not eligible
+QRS-2dc59335fc,discordant,NO,IC2,IC2,eligible
+QRS-f4a8600b7f,jointly_excluded,NO,NO,,not eligible
+QRS-e98396bc52,jointly_excluded,NO,NO,,not eligible
+QRS-7fbfe7484b,jointly_excluded,NO,NO,,not eligible
+QRS-85a0c6bb89,discordant,NO,IC1,IC1,eligible
+QRS-b27e94fa8d,discordant,NO,IC2,IC2,eligible
+QRS-4676ca2ee8,discordant,NO,IC2,IC2,eligible
+QRS-f94547a19f,discordant,REVIEW,IC2,REVIEW,not eligible
+QRS-da732098f9,discordant,NO,IC2,IC2,eligible
+QRS-f2984d83ee,jointly_excluded,REVIEW,NO,,not eligible
+QRS-87475638b1,jointly_excluded,NO,NO,,not eligible
+QRS-441ddd2b7d,discordant,NO,IC1,IC1,eligible
+QRS-af626fbb7d,discordant,EC4,IC2,EC4,not eligible
+QRS-df686646ab,discordant,NO,IC2,NO,not eligible
+QRS-0ce267279e,jointly_excluded,EC3,EC3,,not eligible

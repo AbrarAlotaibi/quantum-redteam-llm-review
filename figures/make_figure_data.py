@@ -68,12 +68,19 @@ def parse_audit(tex):
     studies = []
     for row in table_body(tex, "tab:audit"):
         cells = [c.strip() for c in row.split("&")]
-        if len(cells) != 9:
+        if len(cells) == 11:
+            # Study, Role, Exec., Task and reported scale, QA1, QA2, QA3, Basis, QA4, QA5, Main qualification
+            qa, basis = cells[4:7] + cells[8:10], cells[7]
+        elif len(cells) == 9:
+            # earlier layout without the task and basis columns
+            qa, basis = cells[3:8], ""
+        else:
             raise ValueError("unexpected audit row: %r" % row)
         key = re.search(r"\\citet\{([^}]+)\}", cells[0]).group(1)
         execution = re.sub(r"\$\^\{a\}\$", "", cells[2]).strip()
-        scores = {q: SCORE[c] for q, c in zip(QA, cells[3:8])}
-        studies.append(dict(key=key, roles=cells[1].split("/"), execution=execution, **scores))
+        scores = {q: SCORE[c] for q, c in zip(QA, qa)}
+        studies.append(dict(key=key, roles=cells[1].split("/"), execution=execution,
+                            basis="" if basis == "--" else basis, **scores))
     return studies
 
 
@@ -108,6 +115,8 @@ def parse_pilot(tex):
     out = []
     for row in body.split(r"\\"):
         cells = [c.strip() for c in row.split("&")]
+        if len(cells) == 9:
+            del cells[5]          # "Reached 50%" (k/n); the time column that follows is the restricted mean
         if len(cells) != 8:
             continue
 

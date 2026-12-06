@@ -37,6 +37,10 @@ Each agent read only the rule and its own batch of records, with no web access a
 
 The prompts are verbatim except that the absolute paths of the working folder are shortened, the batch number is a placeholder, and three sentences about the first author in the persona of screener C are left out. The numbers that the article quotes from this screening are computed by `../../figures/make_screening_numbers.py`.
 
+## Validation by the authors
+
+`validation/make_sample.py` draws, with a fixed seed, 60 of the 583 records on which screeners A and B differ and 60 of the 4,714 records that both found not eligible, and shuffles them together. `validation/sample_for_author.csv` lists the 120 records without any screener's code; an author decides each one under `criteria.md` and enters `eligible` or `not eligible`. `validation/sample_key.csv` holds the stratum and the screeners' codes of each record and is opened only afterward. `validation/score_validation.py` then gives, with Wilson 95% intervals, the share of jointly excluded records that the author finds eligible and the author's agreement with each screener on the discordant records. The decisions are not yet entered.
+
 ## Agreement
 
 Between A and B, on all eight codes: 86.7% in phase 1 (Cohen's kappa 0.81) and 88.0% after phase 2 (kappa 0.83). On eligible or not: 90.9% (kappa 0.79) and 92.0% (kappa 0.81). Agreement on the role of the eligible records is 98.7% (kappa 0.98); 30 records received different roles and are not assigned.
